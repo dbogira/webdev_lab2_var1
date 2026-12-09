@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №2 — Варіант 1</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #page-heading {
+            color: #1b4332;
+            border-bottom: 2px solid #2d6a4f;
+            padding-bottom: 8px;
+        }
+
+        .head-style-box {
+            background-color: #e9f5ee;
+            border-left: 4px solid #2d6a4f;
+            padding: 10px 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="status-pin">Лабораторна №2 • Варіант 1</div>
+
+    <header class="top-bar">
+        <h1 id="page-heading">Каскадні таблиці стилів (CSS)</h1>
+        <p style="color: #52606d; font-style: italic;">
+            Практична робота з верстки, позиціонування, обтікання та гнучких контейнерів Flexbox.
+        </p>
+    </header>
+
+    <main class="wrapper">
+        <section class="card">
+            <h2>1. Підключення стилів, блокові та рядкові елементи</h2>
+            <p class="head-style-box">
+                Цей блок оформлено за допомогою внутрішньої таблиці стилів у тегу <code>&lt;style&gt;</code>.
+            </p>
+            <div class="block-sample">
+                Блоковий контейнер <code>&lt;div&gt;</code> розтягується на всю доступну ширину батьківського блоку,
+                тоді як <span class="inline-sample">рядковий тег &lt;span&gt;</span> та
+                <span class="inline-sample">наступний &lt;span&gt;</span> розміщуються в одному рядку без перенесення.
+            </div>
+        </section>
+
+        <section class="card card-positioned">
+            <span class="badge-abs">position: absolute</span>
+            <h2>2. Обтікання елементів (float) та позиціонування</h2>
+            <img src="https://www.w3.org/Icons/valid-css-blue"
+                 alt="Логотип стандарту CSS3"
+                 class="img-left">
+            <p>
+                Використання правила <code>float: left</code> зміщує зображення до лівої межі блоку,
+                дозволяючи текстовим абзацам вільно обтікати його з правого боку.
+            </p>
+            <p>
+                Для коректного завершення обтікання та збереження висоти батьківської картки після тексту
+                застосовано порожній елемент із властивістю <code>clear: both</code>.
+            </p>
+            <div class="clear-line"></div>
+        </section>
+
+        <section class="card">
+            <h2>3. Елементи checkbox зі зміною оформлення від стану</h2>
+            <form class="tasks-form">
+                <p>Оберіть виконані етапи лабораторної роботи:</p>
+
+                <div class="check-row">
+                    <input type="checkbox" id="step-html" name="steps" value="html" checked>
+                    <label for="step-html">Створено семантичну структуру HTML5</label>
+                </div>
+
+                <div class="check-row">
+                    <input type="checkbox" id="step-css" name="steps" value="css" checked>
+                    <label for="step-css">Підключено три види таблиць стилів</label>
+                </div>
+
+                <div class="check-row">
+                    <input type="checkbox" id="step-flex" name="steps" value="flex">
+                    <label for="step-flex">Налаштовано сітку елементів на Flexbox</label>
+                </div>
+
+                <div class="check-row">
+                    <input type="checkbox" id="step-valid" name="steps" value="valid">
+                    <label for="step-valid">Пройдено перевірку у валідаторі W3C</label>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>4. Контейнер з елементами на базі Flexbox</h2>
+            <div class="grid-flex">
+                <div class="tile tile-green">1</div>
+                <div class="tile tile-yellow">2</div>
+                <div class="tile tile-yellow">3</div>
+                <div class="tile tile-yellow">4</div>
+                <div class="tile tile-yellow">5</div>
+                <div class="tile tile-yellow">6</div>
+                <div class="tile tile-yellow">7</div>
+                <div class="tile tile-yellow">8</div>
+                <div class="tile tile-wide">9</div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bottom-bar">
+        <p>ХНУРЕ • Група КІУКІ-24-1 • 2026</p>
+    </footer>
+
+</body>
+</html>
